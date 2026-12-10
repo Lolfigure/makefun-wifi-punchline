@@ -4,7 +4,7 @@
 Prints the one line. That's the whole program — the line is the entry.
 """
 
-LINE = "Our Wi-Fi password is my dad's birthday — not because it's secure, but because it's the only password he's ever remembered, including his own."
+LINE = "Our Wi-Fi password is my dad's birthday — not because it's secure, but because it's the only password he's remembered, including his own."
 
 
 def main() -> None:

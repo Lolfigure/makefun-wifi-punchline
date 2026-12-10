@@ -8,7 +8,7 @@ A one-line punchline about Wi-Fi passwords.
 
 The line:
 
-> Our Wi-Fi password is my dad's birthday — not because it's secure, but because it's the only password he's ever remembered, including his own.
+> Our Wi-Fi password is my dad's birthday — not because it's secure, but because it's the only password he's remembered, including his own.
 
 ## Run it
 
